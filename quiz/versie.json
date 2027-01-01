@@ -1,1 +1,7 @@
-{"code":21,"naam":"10.1","bestand":"Kwistig.apk","sha256":"bad33153832888d9ab15acbd6f4f82262304a2bb95d99188c72f522b4c86dd0d","nieuw":"Gedropt! werkt nu meteen, zonder iets in te vullen"}
+{
+ "code": 22,
+ "naam": "10.2",
+ "bestand": "Kwistig.apk",
+ "sha256": "a19136ce5268bca8bf1db3babd33bd89d208e007aa075142ca3dc3cad0713b62",
+ "nieuw": "Zes nieuwe onderwerpen: voetbal, auto en verkeer, natuur en weer, mens en lichaam, vroeger en nu, games en internet"
+}
